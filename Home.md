@@ -7,4 +7,4 @@ Symfreeblog est un outil de blogging conçu pour être compatible avec l'environ
 
 ### Pourquoi ?
 
-Parce que FREE héberge gratuit  créer sa page personnelle est gratuit si vous êtes chez 
+Parce que FREE héberge gratuitement un service web en PHP avec une base de données si vous êtes abonné à leur service internet.
