@@ -9,3 +9,5 @@ on peux les définir ainsi :
 5. ANON   # utilisateur sans compte/non authentifié
 
 l'ordre donne leur hiérarchie. 
+dans un premier temps seuls OWNER et ANON seront implémentés dans leurs accès 
+puisque mon utilisation ne permettras pas aux visiteur de poster de commentaires.
