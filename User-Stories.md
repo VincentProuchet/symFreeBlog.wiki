@@ -1,4 +1,4 @@
-# Importance
+### Importance
 On tend à se jeter dans le développement des projets personnel sans poser à l'écrit le projet que l'ont a en tête.
 les users stories servent à cela, ont se place du point de vue d'un utilisateur pour décrire ce que l'on aurait en utilisant le logiciel
 Le truc : 
