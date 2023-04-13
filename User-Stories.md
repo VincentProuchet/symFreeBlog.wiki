@@ -13,3 +13,4 @@ Cette user storie décrit parfaitement le fait qu'il faudra un controller pour r
  - un utilisateur doit pouvoir s'authentifier.
  - un utilisateur authentifié comme REDACTOR doit pouvoir créer/rédiger et publier/dé-publier/supprimer des articles.
  - un utilisateur authentifié doit pouvoir commenter un article.
+ - Un utilisateur non authentifié ne doit PAS pouvoir créer/modifier/publier/dé-publier/supprimer ou commenter un/des articles.
