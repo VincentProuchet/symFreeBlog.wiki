@@ -3,7 +3,7 @@ On tend à se jeter dans le développement des projets personnel sans poser à l
 les users stories servent à cela, ont se place du point de vue d'un utilisateur pour décrire ce que l'on aurait en utilisant le logiciel
 Le truc : 
 ceci est un projet back-end en REST, il n'y as pas d'affichage, seulement des données.
-ça ne veux pas dire que l'ont ne peux pas appliquer les users stories, seulement qu'ils faut un peux plus d'imagination.
+ça ne veux pas dire que l'ont ne peux pas appliquer les users stories, seulement qu'ils faut un peux plus d'imagination.<br>
  ex : 
 - un utilisateur arrive sur le site , on lui présente une sélection d'article ou les dix derniers.<br>
 
