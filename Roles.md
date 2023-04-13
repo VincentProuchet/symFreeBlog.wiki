@@ -2,11 +2,14 @@ La sécurité de Symfony demande d'implémenter des rôles pour les différents 
 
 on peux les définir ainsi : 
 
-1. OWNER  # propriétaire du site 
-2. ADMIN  # administrateur
-3. MODO   # modérateur
-4. USER   # utilisateur
-5. ANON   # utilisateur sans compte/non authentifié
+```
+- OWNER      # propriétaire du site 
+- ADMIN      # administrateur
+- REDACTOR   # un rédacteur d'article 
+- MODO       # modérateur
+- USER       # utilisateur
+- ANON       # utilisateur sans compte/non authentifié
+```
 
 l'ordre donne leur hiérarchie. 
 dans un premier temps seuls OWNER et ANON seront implémentés dans leurs accès 
