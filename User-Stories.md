@@ -9,3 +9,7 @@ ceci est un projet back-end en REST, il n'y as pas d'affichage, seulement des do
 
 Si vous regardez dans la documentation de l'API vous verrez un get all articles, certes les fait de ne transmettre que du Json réduit considérablement la taille du transfert mais un blog de plusieurs années à raison de plusieurs articles par semaines verrat vite cette taille exploser, sans compter que charger tous les articles serait du gâchis de bande passante si l'ont considère qu'un visiteur ne regarderas pas plus de trois ou quatre articles.
 Cette user storie décrit parfaitement le fait qu'il faudra un controller pour récupérer la sélection (et donc les moyens de la créer et sauvegarder) ou les dix derniers articles.
+
+ - un utilisateur doit pouvoir s'authentifier.
+ - un utilisateur authentifié comme REDACTOR doit pouvoir créer/rédiger et publier/dé-publier/supprimer des articles.
+ - un utilisateur authentifié doit pouvoir commenter un article.
